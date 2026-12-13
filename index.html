@@ -275,7 +275,7 @@ function cardHTML(a,byline,sec,idx,lead){
 function renderTapa(){
   var pol=(DATA.politica.articles||[])[0], inter=(DATA.internacionales.articles||[])[0], loc=(DATA.locales.articles||[])[0], para=(DATA.paranormal.articles||[])[0];
   if(!pol) return;
-  var side=[["internacionales",inter],["locales",loc],["deportes",(DATA.deportes.articles||[])[0]],["economia",(DATA.economia.articles||[])[0]],["paranormal",para]].map(function(x){
+  var side=[["internacionales",inter],["locales",loc],["paranormal",para]].map(function(x){
     var s=x[0],a=x[1]; if(!a) return "";
     var meta=SECTIONS.find(function(m){return m.slug===s;});
     return '<div class="mini" data-sec="'+s+'" data-idx="0" style="cursor:pointer">'
