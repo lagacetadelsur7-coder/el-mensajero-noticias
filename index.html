@@ -289,7 +289,7 @@ function renderTapa(){
     +'<h1>'+esc(pol.headline)+'</h1><p>'+esc(excerpt(pol.body,340))+'</p>'
     +'<div class="byline">Por <b>Martín Echeverri</b> · El Mensajero Noticias</div>'
     +'<button class="leer-mas" type="button">Leer nota completa →</button></div>'
-    +'<div class="side">'+side+'</div></div><div class="tapa-extra">'+[["deportes",(DATA.deportes.articles||[])[0]],["economia",(DATA.economia.articles||[])[0]]].map(function(x){var a=x[1];if(!a)return "";var meta=SECTIONS.find(function(m){return m.slug===x[0]});return '<div class="mini" data-sec="'+x[0]+'" data-idx="0" style="cursor:pointer"><img src="'+esc(a.image_url||"")+'" alt="" onerror="this.style.display=\'none\'"><div class="mini-tag">'+esc(meta.title)+'</div><h3>'+esc(a.headline)+'</h3></div>'}).join("")+'</div></div>';
+    +'<div class="side">'+side+'</div></div></div>';
 }
 function renderSecciones(){
   document.getElementById('secciones').innerHTML = SECTIONS.map(function(m){
