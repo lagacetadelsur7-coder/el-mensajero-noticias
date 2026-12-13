@@ -34,7 +34,7 @@ nav a:hover{background:var(--gold);color:var(--navy)}
 .hero{display:grid;grid-template-columns:1.6fr 1fr;gap:1.2rem}
 .hero .main h1{font-size:2.5rem;line-height:1.15;margin:.5rem 0}
 .hero .main img{width:100%;border-radius:8px}
-.hero .side{display:flex;flex-direction:column;gap:1rem}
+.hero .side{display:flex;flex-direction:column;gap:1rem}.tapa-extra{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin-top:1rem}@media(max-width:760px){.tapa-extra{grid-template-columns:1fr}}
 .mini{background:var(--paper);border:1px solid var(--line);border-radius:10px;padding:.75rem .85rem}
 .mini-tag{font-family:Arial,Helvetica,sans-serif;font-size:.68rem;font-weight:800;letter-spacing:.18em;color:var(--navy);margin-bottom:.3rem}
 .mini img{width:100%;border-radius:6px;margin-bottom:.4rem}
@@ -289,7 +289,7 @@ function renderTapa(){
     +'<h1>'+esc(pol.headline)+'</h1><p>'+esc(excerpt(pol.body,340))+'</p>'
     +'<div class="byline">Por <b>Martín Echeverri</b> · El Mensajero Noticias</div>'
     +'<button class="leer-mas" type="button">Leer nota completa →</button></div>'
-    +'<div class="side">'+side+'</div></div></div>';
+    +'<div class="side">'+side+'</div></div><div class="tapa-extra">'+[["deportes",(DATA.deportes.articles||[])[0]],["economia",(DATA.economia.articles||[])[0]]].map(function(x){var a=x[1];if(!a)return "";var meta=SECTIONS.find(function(m){return m.slug===x[0]});return '<div class="mini" data-sec="'+x[0]+'" data-idx="0" style="cursor:pointer"><img src="'+esc(a.image_url||"")+'" alt="" onerror="this.style.display=\'none\'"><div class="mini-tag">'+esc(meta.title)+'</div><h3>'+esc(a.headline)+'</h3></div>'}).join("")+'</div></div>';
 }
 function renderSecciones(){
   document.getElementById('secciones').innerHTML = SECTIONS.map(function(m){
