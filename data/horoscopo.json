@@ -1,1 +1,100 @@
-{"articles": [{"body": "Semana de cierre con energía alta: terminá lo que empezaste antes de abrir frentes nuevos. En el trabajo, una decisión tuya destraba al grupo. En el amor, bajá un cambio y escuchá. Cuidá la cabeza y dormí bien.", "headline": "Aries (21 mar – 19 abr)"}, {"body": "Los números se ordenan si revisás con calma. En el trabajo, un gasto chico evitado hoy es tranquilidad mañana. En el amor, un gesto simple vale oro. Comé liviano y caminá después de cenar.", "headline": "Tauro (20 abr – 20 may)"}, {"body": "Tu palabra llega lejos esta semana: usala para acercar, no para ganar discusiones. En el trabajo, escribí claro y corto. En el amor, una charla sincera aclara el aire. Descansá la vista y soltá el celular.", "headline": "Géminis (21 may – 20 jun)"}, {"body": "Semana de casa y de afectos cercanos. En el trabajo, ordená papeles y pendientes sin apuro. En el amor, la familia agradece tu presencia más que tus soluciones. Dormí con horario y tomá agua.", "headline": "Cáncer (21 jun – 22 jul)"}, {"body": "Se abre una puerta si te animás a pedir lo que merecés. En el trabajo, mostrá resultados con datos. En el amor, un elogio a tiempo cambia el clima. Mové el cuerpo todos los días, aunque sea poco.", "headline": "Leo (23 jul – 22 ago)"}, {"body": "Tu ojo para el detalle evita un error ajeno. En el trabajo, revisá fechas y montos antes de firmar. En el amor, no analices tanto: disfrutá. Cuidá la digestión y bajá el ritmo a la noche.", "headline": "Virgo (23 ago – 22 sep)"}, {"body": "Semana para equilibrar dar y recibir. En el trabajo, un acuerdo justo te deja bien parado. En el amor, decí lo que necesitás sin vueltas. Buscá aire libre y estirá la espalda.", "headline": "Libra (23 sep – 22 oct)"}, {"body": "Algo que venías guardando pide salir a la luz. En el trabajo, tu intuición detecta lo que otros no ven. En el amor, la confianza se construye con hechos. Descansá en serio: el cuerpo pasa factura.", "headline": "Escorpio (23 oct – 21 nov)"}, {"body": "Tu semana, con el cumpleaños cerca o recién pasado: celebrá y proyectá. En el trabajo, una idea grande necesita un primer paso chico. En el amor, compartí tu entusiasmo. Cuidá las piernas y no te excedas en la mesa.", "headline": "Sagitario (22 nov – 21 dic)"}, {"body": "Se acerca tu temporada y se nota: foco y paciencia. En el trabajo, cerrá el año con todo anotado. En el amor, un plan tranquilo en casa renueva. Cuidá rodillas y espalda con pausas.", "headline": "Capricornio (22 dic – 19 ene)"}, {"body": "Una idea distinta puede ser la solución que el grupo busca. En el trabajo, proponela sin miedo. En el amor, la amistad también es una forma de querer. Dormí mejor apagando pantallas temprano.", "headline": "Acuario (20 ene – 18 feb)"}, {"body": "Semana sensible y creativa: hacé lugar para lo que te inspira. En el trabajo, no cargues con problemas ajenos. En el amor, un detalle pensado con cariño emociona. Cuidá los pies y buscá agua y silencio.", "headline": "Piscis (19 feb – 20 mar)"}]}
+{
+  "articles": [
+    {
+      "body": "Semana de cierre con energía alta: terminá lo que empezaste antes de abrir frentes nuevos. En el trabajo, una decisión tuya destraba al grupo. En el amor, bajá un cambio y escuchá. Cuidá la cabeza y dormí bien.",
+      "headline": "Aries (21 mar – 19 abr)"
+    },
+    {
+      "body": "Los números se ordenan si revisás con calma. En el trabajo, un gasto chico evitado hoy es tranquilidad mañana. En el amor, un gesto simple vale oro. Comé liviano y caminá después de cenar.",
+      "headline": "Tauro (20 abr – 20 may)"
+    },
+    {
+      "body": "Tu palabra llega lejos esta semana: usala para acercar, no para ganar discusiones. En el trabajo, escribí claro y corto. En el amor, una charla sincera aclara el aire. Descansá la vista y soltá el celular.",
+      "headline": "Géminis (21 may – 20 jun)"
+    },
+    {
+      "body": "Semana de casa y de afectos cercanos. En el trabajo, ordená papeles y pendientes sin apuro. En el amor, la familia agradece tu presencia más que tus soluciones. Dormí con horario y tomá agua.",
+      "headline": "Cáncer (21 jun – 22 jul)"
+    },
+    {
+      "body": "Se abre una puerta si te animás a pedir lo que merecés. En el trabajo, mostrá resultados con datos. En el amor, un elogio a tiempo cambia el clima. Mové el cuerpo todos los días, aunque sea poco.",
+      "headline": "Leo (23 jul – 22 ago)"
+    },
+    {
+      "body": "Tu ojo para el detalle evita un error ajeno. En el trabajo, revisá fechas y montos antes de firmar. En el amor, no analices tanto: disfrutá. Cuidá la digestión y bajá el ritmo a la noche.",
+      "headline": "Virgo (23 ago – 22 sep)"
+    },
+    {
+      "body": "Semana para equilibrar dar y recibir. En el trabajo, un acuerdo justo te deja bien parado. En el amor, decí lo que necesitás sin vueltas. Buscá aire libre y estirá la espalda.",
+      "headline": "Libra (23 sep – 22 oct)"
+    },
+    {
+      "body": "Algo que venías guardando pide salir a la luz. En el trabajo, tu intuición detecta lo que otros no ven. En el amor, la confianza se construye con hechos. Descansá en serio: el cuerpo pasa factura.",
+      "headline": "Escorpio (23 oct – 21 nov)"
+    },
+    {
+      "body": "Tu semana, con el cumpleaños cerca o recién pasado: celebrá y proyectá. En el trabajo, una idea grande necesita un primer paso chico. En el amor, compartí tu entusiasmo. Cuidá las piernas y no te excedas en la mesa.",
+      "headline": "Sagitario (22 nov – 21 dic)"
+    },
+    {
+      "body": "Se acerca tu temporada y se nota: foco y paciencia. En el trabajo, cerrá el año con todo anotado. En el amor, un plan tranquilo en casa renueva. Cuidá rodillas y espalda con pausas.",
+      "headline": "Capricornio (22 dic – 19 ene)"
+    },
+    {
+      "body": "Una idea distinta puede ser la solución que el grupo busca. En el trabajo, proponela sin miedo. En el amor, la amistad también es una forma de querer. Dormí mejor apagando pantallas temprano.",
+      "headline": "Acuario (20 ene – 18 feb)"
+    },
+    {
+      "body": "Semana sensible y creativa: hacé lugar para lo que te inspira. En el trabajo, no cargues con problemas ajenos. En el amor, un detalle pensado con cariño emociona. Cuidá los pies y buscá agua y silencio.",
+      "headline": "Piscis (19 feb – 20 mar)"
+    },
+    {
+      "headline": "Horóscopo Chino · Rata",
+      "body": "Semana para guardar y planificar: un ahorro chico te da aire. En el amor, sinceridad sin vueltas."
+    },
+    {
+      "headline": "Horóscopo Chino · Buey",
+      "body": "Constancia premiada: lo que venís trabajando empieza a dar frutos. Cuidá la espalda y descansá."
+    },
+    {
+      "headline": "Horóscopo Chino · Tigre",
+      "body": "Energía alta y ganas de avanzar: elegí una batalla y ganala. En el amor, pasión con diálogo."
+    },
+    {
+      "headline": "Horóscopo Chino · Conejo",
+      "body": "Semana suave: buscá calma y buena compañía. Una noticia familiar te alegra."
+    },
+    {
+      "headline": "Horóscopo Chino · Dragón",
+      "body": "Brillo propio: te miran y te escuchan. Usá esa fuerza para cerrar un proyecto."
+    },
+    {
+      "headline": "Horóscopo Chino · Serpiente",
+      "body": "Intuición fina: confiá en tu primera impresión. En dinero, esperá antes de decidir."
+    },
+    {
+      "headline": "Horóscopo Chino · Caballo",
+      "body": "Movimiento y viajes cortos: la semana te pide aire libre. En el amor, espontaneidad."
+    },
+    {
+      "headline": "Horóscopo Chino · Cabra",
+      "body": "Creatividad en alza: una idea tuya puede volverse ingreso. Rodeate de gente que suma."
+    },
+    {
+      "headline": "Horóscopo Chino · Mono",
+      "body": "Ingenio a full: resolvés lo que otros no pueden. Cuidá no prometer de más."
+    },
+    {
+      "headline": "Horóscopo Chino · Gallo",
+      "body": "Orden y detalle: tu precisión evita un problema. En el amor, bajá la exigencia."
+    },
+    {
+      "headline": "Horóscopo Chino · Perro",
+      "body": "Lealtad recompensada: un amigo te devuelve un favor. Semana ideal para ayudar."
+    },
+    {
+      "headline": "Horóscopo Chino · Cerdo",
+      "body": "Abundancia tranquila: disfrutá lo logrado sin culpa. Buena semana para la familia."
+    }
+  ]
+}
