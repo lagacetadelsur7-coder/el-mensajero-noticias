@@ -153,6 +153,8 @@ html[data-theme="dark"] .card .imgwrap{background:#262640}
 html[data-theme="dark"] .tapa{border-color:#3d3d6e}
 html[data-theme="dark"] .sechead h2,html[data-theme="dark"] .signo h4,html[data-theme="dark"] .efe-txt h4{color:#e8e6ff}
 html[data-theme="dark"] .mini-tag{color:#9fb4ff}
+html[data-theme="dark"] .slogan{color:#e8e6ff}
+.seccion{scroll-margin-top:64px}
 html[data-theme="dark"] .masthead img.logo{background:#faf8f2;border-radius:12px;padding:.3rem .6rem}
 html[data-theme="dark"] .btn:hover{background:#2a2a4a;color:var(--gold)}
 .theme-btn{background:transparent;border:1px solid rgba(255,255,255,.5);color:#fff;border-radius:999px;padding:.35rem .8rem;font-size:1rem;cursor:pointer;font-family:Arial,Helvetica,sans-serif}
@@ -277,13 +279,18 @@ function cardHTML(a,byline,sec,idx,lead){
     +'<button class="leer-mas" type="button">Leer nota completa →</button></div></article>';
 }
 function renderTapa(){
-  var pol=(DATA.politica.articles||[])[0], inter=(DATA.internacionales.articles||[])[0], loc=(DATA.locales.articles||[])[0], para=(DATA.paranormal.articles||[])[0], eco=(DATA.economia.articles||[])[0];
+  var pol=(DATA.politica.articles||[])[0], inter=(DATA.internacionales.articles||[])[0], loc=(DATA.locales.articles||[])[0], para=(DATA.paranormal.articles||[])[0], eco=(DATA.economia.articles||[])[0], dep=(DATA.deportes.articles||[])[0];
   if(!pol) return;
   var mas = eco ? '<div class="tapa-mas" data-sec="economia" data-idx="0">'
     +'<img src="'+esc(eco.image_url||"")+'" alt="" onerror="this.style.display=\'none\'">'
     +'<div><div class="mini-tag">ECONOMÍA</div><h3>'+esc(eco.headline)+'</h3>'
     +'<p>'+esc(excerpt(eco.body,220))+'</p>'
     +'<div class="byline">Por <b>'+esc(eco.byline||"Paula Sosa")+'</b></div></div></div>' : "";
+  if(dep){ mas += '<div class="tapa-mas" data-sec="deportes" data-idx="0">'
+    +'<img src="'+esc(dep.image_url||"")+'" alt="" onerror="this.style.display='none'">'
+    +'<div><div class="mini-tag">DEPORTES</div><h3>'+esc(dep.headline)+'</h3>'
+    +'<p>'+esc(excerpt(dep.body,220))+'</p>'
+    +'<div class="byline">Por <b>'+esc(dep.byline||"Caro Méndez")+'</b></div></div></div>'; }
   var side=[["internacionales",inter],["locales",loc],["paranormal",para]].map(function(x){
     var s=x[0],a=x[1]; if(!a) return "";
     var meta=SECTIONS.find(function(m){return m.slug===s;});
