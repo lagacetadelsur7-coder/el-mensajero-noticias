@@ -1,100 +1,100 @@
 {
-  "articles": [
-    {
-      "body": "Semana de cierre con energía alta: terminá lo que empezaste antes de abrir frentes nuevos. En el trabajo, una decisión tuya destraba al grupo. En el amor, bajá un cambio y escuchá. Cuidá la cabeza y dormí bien.",
-      "headline": "Aries (21 mar – 19 abr)"
-    },
-    {
-      "body": "Los números se ordenan si revisás con calma. En el trabajo, un gasto chico evitado hoy es tranquilidad mañana. En el amor, un gesto simple vale oro. Comé liviano y caminá después de cenar.",
-      "headline": "Tauro (20 abr – 20 may)"
-    },
-    {
-      "body": "Tu palabra llega lejos esta semana: usala para acercar, no para ganar discusiones. En el trabajo, escribí claro y corto. En el amor, una charla sincera aclara el aire. Descansá la vista y soltá el celular.",
-      "headline": "Géminis (21 may – 20 jun)"
-    },
-    {
-      "body": "Semana de casa y de afectos cercanos. En el trabajo, ordená papeles y pendientes sin apuro. En el amor, la familia agradece tu presencia más que tus soluciones. Dormí con horario y tomá agua.",
-      "headline": "Cáncer (21 jun – 22 jul)"
-    },
-    {
-      "body": "Se abre una puerta si te animás a pedir lo que merecés. En el trabajo, mostrá resultados con datos. En el amor, un elogio a tiempo cambia el clima. Mové el cuerpo todos los días, aunque sea poco.",
-      "headline": "Leo (23 jul – 22 ago)"
-    },
-    {
-      "body": "Tu ojo para el detalle evita un error ajeno. En el trabajo, revisá fechas y montos antes de firmar. En el amor, no analices tanto: disfrutá. Cuidá la digestión y bajá el ritmo a la noche.",
-      "headline": "Virgo (23 ago – 22 sep)"
-    },
-    {
-      "body": "Semana para equilibrar dar y recibir. En el trabajo, un acuerdo justo te deja bien parado. En el amor, decí lo que necesitás sin vueltas. Buscá aire libre y estirá la espalda.",
-      "headline": "Libra (23 sep – 22 oct)"
-    },
-    {
-      "body": "Algo que venías guardando pide salir a la luz. En el trabajo, tu intuición detecta lo que otros no ven. En el amor, la confianza se construye con hechos. Descansá en serio: el cuerpo pasa factura.",
-      "headline": "Escorpio (23 oct – 21 nov)"
-    },
-    {
-      "body": "Tu semana, con el cumpleaños cerca o recién pasado: celebrá y proyectá. En el trabajo, una idea grande necesita un primer paso chico. En el amor, compartí tu entusiasmo. Cuidá las piernas y no te excedas en la mesa.",
-      "headline": "Sagitario (22 nov – 21 dic)"
-    },
-    {
-      "body": "Se acerca tu temporada y se nota: foco y paciencia. En el trabajo, cerrá el año con todo anotado. En el amor, un plan tranquilo en casa renueva. Cuidá rodillas y espalda con pausas.",
-      "headline": "Capricornio (22 dic – 19 ene)"
-    },
-    {
-      "body": "Una idea distinta puede ser la solución que el grupo busca. En el trabajo, proponela sin miedo. En el amor, la amistad también es una forma de querer. Dormí mejor apagando pantallas temprano.",
-      "headline": "Acuario (20 ene – 18 feb)"
-    },
-    {
-      "body": "Semana sensible y creativa: hacé lugar para lo que te inspira. En el trabajo, no cargues con problemas ajenos. En el amor, un detalle pensado con cariño emociona. Cuidá los pies y buscá agua y silencio.",
-      "headline": "Piscis (19 feb – 20 mar)"
-    },
-    {
-      "headline": "Horóscopo Chino · Rata",
-      "body": "Semana para guardar y planificar: un ahorro chico te da aire. En el amor, sinceridad sin vueltas."
-    },
-    {
-      "headline": "Horóscopo Chino · Buey",
-      "body": "Constancia premiada: lo que venís trabajando empieza a dar frutos. Cuidá la espalda y descansá."
-    },
-    {
-      "headline": "Horóscopo Chino · Tigre",
-      "body": "Energía alta y ganas de avanzar: elegí una batalla y ganala. En el amor, pasión con diálogo."
-    },
-    {
-      "headline": "Horóscopo Chino · Conejo",
-      "body": "Semana suave: buscá calma y buena compañía. Una noticia familiar te alegra."
-    },
-    {
-      "headline": "Horóscopo Chino · Dragón",
-      "body": "Brillo propio: te miran y te escuchan. Usá esa fuerza para cerrar un proyecto."
-    },
-    {
-      "headline": "Horóscopo Chino · Serpiente",
-      "body": "Intuición fina: confiá en tu primera impresión. En dinero, esperá antes de decidir."
-    },
-    {
-      "headline": "Horóscopo Chino · Caballo",
-      "body": "Movimiento y viajes cortos: la semana te pide aire libre. En el amor, espontaneidad."
-    },
-    {
-      "headline": "Horóscopo Chino · Cabra",
-      "body": "Creatividad en alza: una idea tuya puede volverse ingreso. Rodeate de gente que suma."
-    },
-    {
-      "headline": "Horóscopo Chino · Mono",
-      "body": "Ingenio a full: resolvés lo que otros no pueden. Cuidá no prometer de más."
-    },
-    {
-      "headline": "Horóscopo Chino · Gallo",
-      "body": "Orden y detalle: tu precisión evita un problema. En el amor, bajá la exigencia."
-    },
-    {
-      "headline": "Horóscopo Chino · Perro",
-      "body": "Lealtad recompensada: un amigo te devuelve un favor. Semana ideal para ayudar."
-    },
-    {
-      "headline": "Horóscopo Chino · Cerdo",
-      "body": "Abundancia tranquila: disfrutá lo logrado sin culpa. Buena semana para la familia."
-    }
-  ]
+ "articles": [
+  {
+   "headline": "Aries (21 mar – 19 abr)",
+   "body": "La semana de Navidad te encuentra con ganas de cerrar pendientes y bajar el ritmo. Una charla familiar puede ordenar lo que venías postergando. En el trabajo, dejá todo prolijo antes del descanso. Elegí una sola prioridad para el año que empieza."
+  },
+  {
+   "headline": "Tauro (20 abr – 20 may)",
+   "body": "El cierre del año te pide sencillez: buena mesa, afectos cercanos y nada de gastos impulsivos. Una noticia económica puede darte alivio si revisás números con calma. En lo personal, un gesto generoso vale más que un regalo caro. Brindá por lo logrado."
+  },
+  {
+   "headline": "Géminis (21 may – 20 jun)",
+   "body": "Tu cabeza va a mil entre saludos, planes y mensajes, pero esta semana conviene elegir. Una conversación pendiente puede destrabarse si escuchás sin interrumpir. En lo laboral, cerrá el año con una lista breve y realista. Disfrutá a quienes tenés cerca."
+  },
+  {
+   "headline": "Cáncer (21 jun – 22 jul)",
+   "body": "La Navidad toca tu fibra más íntima: hogar, familia y recuerdos. Permitite emocionar sin cargar con todo. Alguien cercano necesita tu escucha, no tus soluciones. En lo económico, cuidá el presupuesto de las fiestas. Sabés quiénes son tu verdadera casa."
+  },
+  {
+   "headline": "Leo (23 jul – 22 ago)",
+   "body": "Semana para brillar sin exagerar: tu presencia anima cualquier mesa navideña. Un reconocimiento laboral o personal puede llegar antes de fin de año. Evitá discusiones por orgullo y elegí el gesto magnánimo. Un proyecto creativo pide pista para el año nuevo."
+  },
+  {
+   "headline": "Virgo (23 ago – 22 sep)",
+   "body": "Tu talento organizador salva las fiestas: listas, horarios y detalles bajo control. Pero ojo con querer que todo salga perfecto; la Navidad también es improvisar. En el trabajo, un cierre ordenado te deja la cabeza libre. Regalate descanso verdadero, sin pantallas."
+  },
+  {
+   "headline": "Libra (23 sep – 22 oct)",
+   "body": "El clima navideño te sienta bien: encuentros, belleza y buena compañía. Una decisión de pareja o sociedad puede madurar si hablás con franqueza y sin apuro. En lo económico, equilibrá generosidad y prudencia. Soltá lo que ya no te representa."
+  },
+  {
+   "headline": "Escorpio (23 oct – 21 nov)",
+   "body": "Semana intensa, como te gusta: verdades que salen a la luz y emociones que piden orden. En familia, elegí qué batallas valen la pena y cuáles no. Un ingreso o una deuda puede resolverse si actuás con estrategia. Menos control, más confianza."
+  },
+  {
+   "headline": "Sagitario (22 nov – 21 dic)",
+   "body": "Aprovechá el envión de las fiestas, sin prometer de más. Una escapada de fin de año puede renovarte. En lo laboral, anotá esa idea grande: el año nuevo la puede hacer crecer mucho si la cuidás con constancia y alegría."
+  },
+  {
+   "headline": "Capricornio (22 dic – 19 ene)",
+   "body": "Con el Sol entrando en tu signo, la semana de Navidad marca tu verdadero año nuevo personal. Es tiempo de balance honesto: qué construiste, qué falta, qué sobra. En familia, tu palabra ordena y calma. Permitite celebrar tus logros."
+  },
+  {
+   "headline": "Acuario (20 ene – 18 feb)",
+   "body": "Las fiestas te encuentran entre amigos, ideas y planes poco convencionales. Una propuesta colectiva puede entusiasmarte para el año que empieza. En lo personal, sorprendé con un gesto original en vez de un regalo previsible. Cuidá tu descanso: la cabeza también necesita vacaciones."
+  },
+  {
+   "headline": "Piscis (19 feb – 20 mar)",
+   "body": "La Navidad despierta tu sensibilidad y tu imaginación: música, recuerdos y ganas de abrazar. Una persona lejana puede acercarse con un mensaje que te emocione. En lo económico, evitá compras por impulso sentimental. Perdoná y perdonate: el año nuevo promete serenidad."
+  },
+  {
+   "headline": "Horóscopo Chino · Rata",
+   "body": "Semana de balances y estrategias: tu astucia ordena gastos de fiestas y deja resto para enero. Una conversación familiar puede abrir una oportunidad inesperada. No guardes todo para vos: compartir la mesa y los planes multiplica la buena suerte. El año nuevo te encuentra despierta y con ventaja."
+  },
+  {
+   "headline": "Horóscopo Chino · Buey",
+   "body": "El cierre del año premia tu constancia: lo que sembraste con paciencia empieza a dar frutos. En Navidad, tu presencia serena sostiene a la familia. Evitá cargar con tareas ajenas y permitite descansar. Una decisión económica prudente ahora te dará tranquilidad durante buena parte del año que comienza."
+  },
+  {
+   "headline": "Horóscopo Chino · Tigre",
+   "body": "Tu energía contagia las fiestas, pero conviene dosificarla: no todo es aventura, también hay que escuchar. Un reconocimiento puede llegar de donde menos lo esperás. En lo personal, un gesto valiente aclara un malentendido. El año nuevo te pide foco: elegí una meta grande y avanzá sin dispersarte."
+  },
+  {
+   "headline": "Horóscopo Chino · Conejo",
+   "body": "Semana ideal para tu diplomacia: suavizás tensiones familiares y hacés que la mesa navideña sea un refugio. Un regalo pensado con cariño te alegra. Cuidá tu descanso y evitá ambientes cargados. El cierre del año te deja en paz con una decisión que venías postergando."
+  },
+  {
+   "headline": "Horóscopo Chino · Dragón",
+   "body": "Brillás en las celebraciones y tu entusiasmo levanta cualquier reunión. Ojo con los excesos de gasto o de palabra: la Navidad no necesita demostraciones. Un proyecto importante puede recibir un empujón antes de fin de año. Entrá al año nuevo con humildad y ambición en partes iguales."
+  },
+  {
+   "headline": "Horóscopo Chino · Serpiente",
+   "body": "Tu intuición está afilada en esta semana de cierres: percibís lo que otros callan. En lo económico, una movida discreta puede rendir en enero. La Navidad te invita a soltar un secreto o un rencor viejo y empezar el año más liviana."
+  },
+  {
+   "headline": "Horóscopo Chino · Caballo",
+   "body": "Movimiento y encuentros marcan tus fiestas: viajes cortos, visitas y planes que se arman sobre la marcha. Reservá un rato de silencio para vos. En el trabajo, cerrá el año sin dejar cabos sueltos. El año nuevo promete caminos abiertos si elegís bien la dirección."
+  },
+  {
+   "headline": "Horóscopo Chino · Cabra",
+   "body": "La Navidad toca tu costado artístico y hogareño: decorar, cocinar o crear algo con las manos te llena el alma. Una persona querida valora tu sensibilidad. En lo económico, prudencia con los regalos. El cierre del año te encuentra agradecida y con ganas de cuidar tu mundo."
+  },
+  {
+   "headline": "Horóscopo Chino · Mono",
+   "body": "Tu ingenio resuelve imprevistos de las fiestas con una sonrisa: nadie como vos para improvisar. Evitá bromas que puedan herir en la mesa familiar. Una idea laboral nacida entre brindis puede valer oro en enero; anotala. El año nuevo te pide constancia para que el talento rinda frutos."
+  },
+  {
+   "headline": "Horóscopo Chino · Gallo",
+   "body": "Semana para lucirte con orden y detalle: tu mesa navideña puede ser la más prolija del barrio. Cuidado con criticar de más; la fiesta pide indulgencia. Un logro profesional merece ser celebrado sin falsa modestia. El año nuevo te encuentra con planes claros y la cresta bien alta."
+  },
+  {
+   "headline": "Horóscopo Chino · Perro",
+   "body": "Tu lealtad se nota en las fiestas: estás para todos, aunque nadie te lo pida. Permitite también recibir cuidados. Una charla sincera con un amigo fortalece el vínculo para el año que viene. En lo económico, tu prudencia evita sobresaltos. Navidad en paz, como merecés."
+  },
+  {
+   "headline": "Horóscopo Chino · Cerdo",
+   "body": "Abundancia y buena mesa: la Navidad es tu territorio natural, y tu generosidad reúne a la familia. Cuidá los excesos para llegar bien a fin de año. Un gesto de gratitud cierra el ciclo con elegancia. El año nuevo promete prosperidad si mantenés el corazón abierto."
+  }
+ ]
 }
