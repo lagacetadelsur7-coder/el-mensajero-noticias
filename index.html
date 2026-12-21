@@ -287,7 +287,7 @@ function renderTapa(){
     +'<p>'+esc(excerpt(eco.body,220))+'</p>'
     +'<div class="byline">Por <b>'+esc(eco.byline||"Paula Sosa")+'</b></div></div></div>' : "";
   if(dep){ mas += '<div class="tapa-mas" data-sec="deportes" data-idx="0">'
-    +'<img src="'+esc(dep.image_url||"")+'" alt="" onerror="this.style.display='none'">'
+    +'<img src="'+esc(dep.image_url||"")+'" alt="" onerror="this.style.display=\'none\'">'
     +'<div><div class="mini-tag">DEPORTES</div><h3>'+esc(dep.headline)+'</h3>'
     +'<p>'+esc(excerpt(dep.body,220))+'</p>'
     +'<div class="byline">Por <b>'+esc(dep.byline||"Caro Méndez")+'</b></div></div></div>'; }
