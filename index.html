@@ -178,7 +178,7 @@ img{-webkit-user-drag:none;user-drag:none}
   <div class="slogan">&ldquo;La verdad <b>puede más</b> que la razón&rdquo;</div>
 </header>
 <nav>
-<a href="#inicio">INICIO</a><a href="#locales">LOCALES</a><a href="#politica">POLÍTICA</a><a href="#internacionales">INTERNACIONALES</a><a href="#actualidad">ACTUALIDAD</a><a href="#espectaculos">ESPECTÁCULOS</a><a href="#deportes">DEPORTES</a><a href="#economia">ECONOMÍA</a><a href="#paranormal">PARANORMAL</a><a href="#arte">ARTE Y POESÍA</a><a href="#entrevistas">ENTREVISTAS</a><a href="#horoscopo">HORÓSCOPO</a><a href="#efemerides">EFEMÉRIDES</a><a href="#curiosidades">CURIOSIDADES</a><a href="#frase">FRASE DE LA SEMANA</a>
+<a href="#inicio">INICIO</a><a href="#locales">LOCALES</a><a href="#policiales">POLICIALES</a><a href="#politica">POLÍTICA</a><a href="#internacionales">INTERNACIONALES</a><a href="#actualidad">ACTUALIDAD</a><a href="#espectaculos">ESPECTÁCULOS</a><a href="#deportes">DEPORTES</a><a href="#economia">ECONOMÍA</a><a href="#paranormal">PARANORMAL</a><a href="#arte">ARTE Y POESÍA</a><a href="#entrevistas">ENTREVISTAS</a><a href="#horoscopo">HORÓSCOPO</a><a href="#efemerides">EFEMÉRIDES</a><a href="#curiosidades">CURIOSIDADES</a><a href="#frase">FRASE DE LA SEMANA</a>
 </nav>
 <div class="wrap">
   <div id="tapa"></div>
@@ -253,7 +253,7 @@ img{-webkit-user-drag:none;user-drag:none}
   </div>
 </div>
 <script>
-var SECTIONS = [{"slug": "locales", "title": "LOCALES", "desc": "Río Cuarto · Córdoba y la provincia", "byline": "Mariana Quiroga"}, {"slug": "politica", "title": "POLÍTICA", "desc": "Toda la Argentina", "byline": "Martín Echeverri"}, {"slug": "internacionales", "title": "INTERNACIONALES", "desc": "El mundo, semana a semana", "byline": "Diego Almada"}, {"slug": "actualidad", "title": "ACTUALIDAD", "desc": "Sucesos · Naturaleza · Ciencia · Sociedad", "byline": "Javier Roldán"}, {"slug": "espectaculos", "title": "ESPECTÁCULOS", "desc": "Cine · Música · Cultura", "byline": "Lucía Ferrer"}, {"slug": "deportes", "title": "DEPORTES", "desc": "Fútbol y todos los deportes", "byline": "Caro Méndez"}, {"slug": "economia", "title": "ECONOMÍA", "desc": "Bolsillos · Dólar · Mercados", "byline": "Paula Sosa"}, {"slug": "paranormal", "title": "PARANORMAL", "desc": "Misterios · Ovnis · Duendes", "byline": "Víctor Salazar"}, {"slug": "arte", "title": "ARTE Y POESÍA", "desc": "Poesía · Literatura · Artes visuales", "byline": "Emilio Duarte"}];
+var SECTIONS = [{"slug": "locales", "title": "LOCALES", "desc": "Río Cuarto · Córdoba y la provincia", "byline": "Mariana Quiroga"}, {"slug": "policiales", "title": "POLICIALES", "desc": "Los hechos que sacudieron a la Argentina", "byline": "Redacción El Mensajero"}, {"slug": "politica", "title": "POLÍTICA", "desc": "Toda la Argentina", "byline": "Martín Echeverri"}, {"slug": "internacionales", "title": "INTERNACIONALES", "desc": "El mundo, semana a semana", "byline": "Diego Almada"}, {"slug": "actualidad", "title": "ACTUALIDAD", "desc": "Sucesos · Naturaleza · Ciencia · Sociedad", "byline": "Javier Roldán"}, {"slug": "espectaculos", "title": "ESPECTÁCULOS", "desc": "Cine · Música · Cultura", "byline": "Lucía Ferrer"}, {"slug": "deportes", "title": "DEPORTES", "desc": "Fútbol y todos los deportes", "byline": "Caro Méndez"}, {"slug": "economia", "title": "ECONOMÍA", "desc": "Bolsillos · Dólar · Mercados", "byline": "Paula Sosa"}, {"slug": "paranormal", "title": "PARANORMAL", "desc": "Misterios · Ovnis · Duendes", "byline": "Víctor Salazar"}, {"slug": "arte", "title": "ARTE Y POESÍA", "desc": "Poesía · Literatura · Artes visuales", "byline": "Emilio Duarte"}];
 var DATA = {};
 function esc(s){
   return String(s==null?"":s).replace(/[&<>"']/g,function(c){
@@ -392,7 +392,7 @@ document.addEventListener('click',function(e){
   if(x){ abrirNota(x.getAttribute('data-sec'),parseInt(x.getAttribute('data-idx'),10)); }
 });
 function cargar(){
-  var archivos=["locales","politica","internacionales","actualidad","espectaculos","deportes","economia","paranormal","arte","horoscopo","efemerides","curiosidades"];
+  var archivos=["locales","policiales","politica","internacionales","actualidad","espectaculos","deportes","economia","paranormal","arte","horoscopo","efemerides","curiosidades"];
   var ps=archivos.map(function(s){
     return fetch("data/"+s+".json").then(function(r){return r.json();}).then(function(d){DATA[s]=d;});
   });
